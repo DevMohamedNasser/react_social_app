@@ -1,0 +1,1 @@
+import{j as t,H as s}from"./index-BcUha3Cz.js";import{A as o,P as e}from"./Add-C6JT_GyO.js";function n(){return t.jsxs(t.Fragment,{children:[t.jsxs(s,{children:[t.jsx("title",{children:"Kudo | Posts"}),t.jsx("meta",{name:"description",content:"Social app used to facilitate communication. ay habd"})]}),t.jsx(o,{}),t.jsx(e,{})]})}export{n as default};
